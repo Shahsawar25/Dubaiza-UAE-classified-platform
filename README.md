@@ -1,3 +1,5 @@
 # DubaiZA-Web
 
-initial commit to github
+
+v 1.0.0
+initial testing of commit on github  
